@@ -10,4 +10,5 @@ module org.example.appextend {
 
     opens org.example.appextend.viewController to javafx.fxml;
     opens org.example.appextend.controller to javafx.fxml;
+    opens org.example.appextend.model to javafx.base;
 }
